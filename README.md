@@ -1,10 +1,10 @@
-# 落岑AI 实验室｜AI 订阅服务价格指南（2026 年 11 月）
+# 落岑AI 实验室｜AI 订阅服务价格指南（2026 年 12 月）
 
 > 本文整理自「落岑AI 实验室-招代理」小铺的实时商品与价格，涵盖 Claude、OpenAI GPT、Gemini、Grok、Codex、Muse、剪映等服务。价格以店铺页面为准，下单前请认准小铺链接。
 
 🔗 **店铺地址**：https://wzyp.cn/shop/luocen
 
-📅 最后更新：2026 年 11 月
+📅 最后更新：2026 年 12 月
 
 ---
 
@@ -13,7 +13,8 @@
 | 项目 | 说明 |
 | --- | --- |
 | 店铺名称 | 落岑AI 实验室-招代理（已认证，保证金 300 元） |
-| 累计销量 | 554 单 |
+| 累计销量 | 596 单 |
+| 在售商品 | 31 件（卡密 30 + 权益 1） |
 | 客服 QQ | `1078300734` |
 | QQ 群 | `661406492` |
 | 分销码 | `0926` |
@@ -24,55 +25,70 @@
 
 ## 💰 价格一览
 
+> 下列商品名均可点击，直达店铺商品详情页。
+
 ### 🤖 Claude 系列
 
 | 商品 | 价格 |
 | --- | --- |
-| Claude Pro【独享成品号】｜质保订阅｜封号不保（免K成品） | **¥316.8** |
-| Claude 5X【质保订阅】（iOS 渠道正价代充） | **¥845** |
-| Claude 20X【质保订阅】（iOS 渠道正价代充） | **¥1,658** |
+| [claude pro 免k成品（手搓，质保首登）](https://wzyp.cn/item/7clicj) | **¥290** |
+| [Claude Pro【独享成品号】｜质保订阅｜封号不保（免K成品）](https://wzyp.cn/item/fttzvy) | **¥316.8** |
+| [claude 微软普号（已过kyc）](https://wzyp.cn/item/z29f6k) | **¥90** |
+| [Claude 5X【质保订阅】（iOS 渠道正价代充）](https://wzyp.cn/item/o9643j) | **¥841.5** |
+| [Claude 20X【质保订阅】（iOS 渠道正价代充）](https://wzyp.cn/item/h9wh6c) | **¥1,678** |
 
 ### 🟢 OpenAI GPT 系列
 
 | 商品 | 价格 |
 | --- | --- |
-| 直充一个月 Plus 代充 | **¥138** |
-| OpenAI Plus 半价代充独享成品【带邮箱，支持续费/升级/换绑，半成品】质保 30 天 | **¥86** |
-| OpenAI Plus 半价代充独享成品【支持续费/升级/换绑，半成品】质保 30 天订阅 | **¥72** |
-| Plus 菲区半价直充成品号（资格号 + 充值链接）质保 30 天 | **¥90** |
-| G plus 稳定号质保 7 天【实卡渠道】 | **¥65** |
-| G plus 稳定号质保 28 天【东南亚实卡渠道】 | **¥90** |
-| G plus 稳定号质保 28 天【日本实卡渠道】 | **¥90** |
-| G plus 稳定号质保 28 天【日本实卡渠道，质保封号+订阅】 | **¥90** |
-| 直充一个月 Pro100 代充 | **¥700** |
-| 直充一个月 Pro200 代充 | **¥1,300** |
-| 直充一个月 Pro500 代充 | **¥3,300** |
+| [G直充一个月 Plus 代充](https://wzyp.cn/item/h0lsaw) | **¥138** |
+| [【质保7天】G plus 稳定号质保7天【实卡渠道】](https://wzyp.cn/item/8zqd70) | **¥63** |
+| [【质保30天订阅】OpenAI Plus半价代充独享成品【支持续费，升级，换绑】【半成品，看说明】](https://wzyp.cn/item/664rnp) | **¥72** |
+| [【质保30天封号和订阅】OpenAI Plus半价代充独享成品【带邮箱，支持续费，升级，换绑】【半成品 看说明】](https://wzyp.cn/item/d5q5zx) | **¥86** |
+| [【质保30天】Plus菲区半价直充成品号（资格号+充值链接）](https://wzyp.cn/item/z65tt6) | **¥90** |
+| [【质保28天】G plus 稳定号质保28天【日本实卡渠道】](https://wzyp.cn/item/21d3xp) | **¥90** |
+| [【质保28天封号+订阅】G plus 稳定号质保28天【日本 实卡渠道】](https://wzyp.cn/item/1ovec1) | **¥90** |
+| [G直充一个月Pro100 代充](https://wzyp.cn/item/ez7xwq) | **¥700** |
+| [G直充一个月Pro200 代充](https://wzyp.cn/item/w5466b) | **¥1,300** |
+| [直充一个月Pro500 代充](https://wzyp.cn/item/oj1off) | **¥3,300** |
 
 ### 🔵 Gemini 系列
 
+**成品号 / 自助开通**
+
 | 商品 | 价格 |
 | --- | --- |
-| Gemini 白号成品号｜已过 18+ 免改区｜包反重力 Antigravity 可用｜带 RT 带 2FA | **¥35** |
-| 包反重力首登｜随机｜gemini pro 三个月 | **¥35** |
-| Gemini Ultra 5× 家庭组 质保 30 天 | **¥160** |
-| Google AI Ultra 5x 充值 质保订阅（iOS 渠道） | **¥580** |
-| Google AI Ultra 20x 充值 质保订阅（iOS 渠道） | **¥1,080** |
+| [Gemini Pro 3个月会员自助开通CDK1次（协议开通不质保订阅）](https://wzyp.cn/item/94hnzy) | **¥17** |
+| [Gemini 代开3个月 可以使用 Gemini 4 模型（仅开通，风险未知，掉了无售后）](https://wzyp.cn/item/uufbyn) | **¥26.8** |
+| [Gemini 白号成品号｜已过 18+ 免改区｜包反重力 Antigravity 可用｜带 RT 带 2FA](https://wzyp.cn/item/r3hgbs) | **¥47** |
+| [Gemini Pro 3个月反重力成品号带RT（协议开通不质保订阅）](https://wzyp.cn/item/zgke85) | **¥65** |
+
+**官方正价代充（卡充自助充值，质保一个月订阅，可开票）**
+
+| 商品 | 价格 |
+| --- | --- |
+| [Gemini Pro 官方代充【菲区卡充自助充值】](https://wzyp.cn/item/kovt51) | **¥150** |
+| [Gemini Pro 官方代充【日区卡充自助充值】](https://wzyp.cn/item/2m1111) | **¥155** |
+| [Gemini Pro 官方代充【美区卡充自助充值】](https://wzyp.cn/item/xpzbc6) | **¥160** |
+| [Gemini Ultra 5X 官方代充【日区卡充自助充值】](https://wzyp.cn/item/l765eq) | **¥740** |
+| [Gemini Ultra 5X 官方代充【美区卡充自助充值】](https://wzyp.cn/item/2dukdt) | **¥820** |
+| [Gemini Ultra 20X 官方代充【美区卡充自助充值】](https://wzyp.cn/item/4jl5y2) | **¥1,600** |
 
 ### 🟣 Grok 系列
 
 | 商品 | 价格 |
 | --- | --- |
-| GroK Plus（GroK·X·Cursor 三合一订阅）月卡｜质保不掉订阅｜自动充值 | **¥80** |
-| GroK Premium（GroK·X·Cursor 三合一订阅）月卡｜质保不掉订阅｜自动充值 | **¥245** |
+| [GroK Plus（GroK·X·Cursor 三合一订阅）月卡｜质保不掉订阅｜自动充值](https://wzyp.cn/item/il1v5c) | **¥80** |
+| [GroK Premium（GroK·X·Cursor 三合一订阅）月卡｜质保不掉订阅｜自动充值](https://wzyp.cn/item/j9v66b) | **¥245** |
 
 ### 🧩 Codex / Muse / 其他
 
 | 商品 | 价格 |
 | --- | --- |
-| codex 一次性接马 包接到 | **¥2.2** |
-| (质保) codex 长效接马 25–30 天，US 实卡 | **¥7** |
-| MUSE 310亿 Muse 成品号（iCloud 邮箱） | **¥12** |
-| 剪映 VIP 会员 月卡 | **¥25.61** |
+| [codex 一次性接马 包接到](https://wzyp.cn/item/bicx42) | **¥2.2** |
+| [(质保) codex 长效接马 25–30 天，US 实卡](https://wzyp.cn/item/2onmx2) | **¥7** |
+| [MUSE 310亿 Muse 成品号（iCloud 邮箱）](https://wzyp.cn/item/4f2e8p) | **¥20** |
+| [剪映 VIP 会员 月卡](https://wzyp.cn/item/f7nfsv) | **¥25.61** |
 
 ---
 
@@ -110,7 +126,7 @@
 
 ### Q2：质保一般多久？
 
-不同商品不同：G plus 有 7 天 / 28 天档，OpenAI Plus 成品与 Claude iOS 渠道多为 30 天订阅质保。**封号一般不保**，具体以商品页说明为准。
+不同商品不同：G plus 有 7 天 / 28 天档，OpenAI Plus 成品与 Claude iOS 渠道多为 30 天订阅质保；Gemini 官方正价代充为一个月订阅质保。**封号一般不保**，具体以商品页说明为准。
 
 ### Q3：Plus 到期了还能覆盖充值吗？
 
